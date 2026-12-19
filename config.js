@@ -6,6 +6,13 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 // 地図側 UI CSS 上書き: UI の色を言葉の地層（羊皮紙の金とインクの青）に寄せる（Issue #49）
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '派生', '師弟']; // 系譜の道でたどる辺の種別
+export const CROSS_MAP_LINKS = {
+  'MOTOORI_NORINAGA': { map: 'philosophy-map', node: 'MOTOORI_NORINAGA' },
+  'KOJIKIDEN': { map: 'philosophy-map', node: 'KOJIKIDEN' },
+};
+export const CROSS_MAP_NAMES = {
+  'philosophy-map': { ja: '思想と哲学の関連地図', en: 'Map of Philosophy' },
+};
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '影響'; // ガイド表示で文字色を落とす種別
 
