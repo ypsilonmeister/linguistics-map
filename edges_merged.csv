@@ -66,3 +66,72 @@ STRUCTURAL_LINGUISTICS,GENERATIVE_GRAMMAR,影響,チョムスキーは師ハリ�
 GREENBERG,TYPOLOGY,確立,1963年の論文「意味のある要素の順序を中心とした文法の普遍性」で、30言語の比較から含意的普遍性を示した,,1963,確定,His 1963 paper on universals of grammar with reference to the order of meaningful elements drew implicational universals from a 30-language sample.
 STRUCTURAL_LINGUISTICS,TYPOLOGY,影響,プラハ学派（とくにヤコブソン）の含意的法則の考え方が、グリーンバーグの含意的普遍性に先行するとされる,,1963,推定,"The Prague School's idea of implicational laws, especially Jakobson's, is regarded as a precursor of Greenberg's implicational universals."
 LANGUE_PAROLE,GENERATIVE_GRAMMAR,影響,『文法理論の諸相』（1965年）が、言語能力と言語運用の区別をソシュールのラングとパロールに対比して論じた,,1965,確定,Aspects of the Theory of Syntax (1965) discussed the competence/performance distinction in comparison with Saussure's langue and parole.
+URALIC_FAMILY,FINNO_UGRIC,系譜,伝統的分類でウラル語族の主要下位群とされる（サモエード語派との分岐時期・内部構造は論争あり）。,W-612,-2000,推定,Traditional major grouping within Uralic; exact internal branching remains debated.
+FINNO_UGRIC,FINNISH_ESTONIAN,系譜,バルト・フィン諸語としてフィン・ウゴル系から分岐。,W-612,1200,推定,Descended from Finno-Ugric as the Baltic-Finnic sub-branch.
+FINNO_UGRIC,HUNGARIAN,系譜,ウゴル諸語として分岐し10世紀頃に中央ヨーロッパへ定着。,W-612,1000,推定,Descended via Ugric and settled in Central Europe around the 10th century.
+SINO_TIBETAN_FAMILY,OLD_CHINESE,系譜,シナ・チベット祖語から分岐した中国語（Sinitic）の最古の記録段階。,W-612,-1250,推定,Earliest attested stage of the Sinitic branch of Sino-Tibetan.
+SINO_TIBETAN_FAMILY,TIBETO_BURMAN,系譜,シナ・チベット語族の非中国語群（チベット・ビルマ側）として分岐（高次分類には論争あり）。,W-612,-2000,推定,Non-Sinitic branch of Sino-Tibetan; higher-level internal tree remains debated.
+TIBETO_BURMAN,CLASSICAL_TIBETAN,系譜,チベット諸語に属し7世紀以降に古典書き言葉として定着。,W-612,650,推定,"Descended within Tibeto-Burman, standardized as Classical Tibetan from the 7th century."
+TIBETO_BURMAN,BURMESE,系譜,ロロ・ビルマ諸語として分岐し1113年のミャゼディ碑文で記録される。,W-612,1113,確定,"Descended within Lolo-Burmese, attested in the 1113 Myazedi inscription."
+OLD_CHINESE,ORACLE_BONE,可能にした,上古中国語の語彙・文法構造が甲骨文字の記録体系を支えた。,W-612,-1250,推定,Old Chinese language structure underlay the Shang oracle bone script.
+OLD_CHINESE,KANJI,可能にした,上古〜漢代中国語の文字化を通じて漢字体系が統一・標準化された。,W-612,-221,推定,Standardized Chinese script evolved directly to encode Old Chinese.
+AUSTRONESIAN_FAMILY,MALAY_INDONESIAN,系譜,マレー・ポリネシア語派を経て東南アジア島嶼部の交易共通語として展開。,W-612,683,確定,Descended via Malayo-Polynesian and attested from 7th-century Srivijaya inscriptions.
+INDO_IRANIAN,MALAY_INDONESIAN,借用,歴史的な海上交易・仏教・ヒンドゥー文化接触を通じてサンスクリット由来語彙を多数借用。,W-612,683,推定,Extensive historical borrowing of Sanskrit vocabulary via Indian Ocean trade and culture.
+DRAVIDIAN_FAMILY,TAMIL,系譜,南ドラヴィダ語派に属する最古級の記録をもつ代表言語。,W-612,-300,推定,Southern Dravidian language with the earliest attested Dravidian literature.
+DRAVIDIAN_FAMILY,INDO_IRANIAN,借用,南アジアの言語地域（Sprachbund）における長期的接触により、そり舌音等の特徴や語彙の相互影響がある（方向・範囲の一部は論争あり）。,W-612,-1500,推定,Long-term South Asian contact area involving substrate/areal convergence; exact extent debated.
+AFROASIATIC_FAMILY,ANCIENT_EGYPTIAN,系譜,アフロアジア語族の独立した一語派としてナイル川流域で記録された。,W-612,-3200,推定,Independent branch of Afroasiatic attested in the Nile Valley.
+AFROASIATIC_FAMILY,SEMITIC_BRANCH,系譜,アフロアジア語族から分岐しメソポタミア・レヴァント・アラビア半島へ展開。,W-612,-2800,推定,"Major Afroasiatic branch spanning Mesopotamia, the Levant, and Arabia."
+ANCIENT_EGYPTIAN,EGYPTIAN_HIEROGLYPHS,可能にした,古代エジプト語の子音骨格構造がヒエログリフの表音・表意体系を生み出した。,W-612,-3200,推定,Ancient Egyptian consonantal structure shaped the hieroglyphic writing system.
+SEMITIC_BRANCH,AKKADIAN,系譜,東セム語派として分岐し最古のセム語文献を残した。,W-612,-2500,推定,East Semitic branch representing the earliest attested Semitic language.
+CUNEIFORM,AKKADIAN,借用,シュメール語の楔形文字を借用・適応してセム系のアッカド語を記録した。,W-612,-2500,推定,Adapted Sumerian cuneiform script to write the Semitic Akkadian language.
+SEMITIC_BRANCH,PHOENICIAN_ALPHABET,可能にした,セム系言語の子音語根構造が母音を省くアブジャド（フェニキア文字）の成立を可能にした。,W-612,-1050,推定,Semitic consonantal root morphology enabled the development of the Phoenician abjad.
+TURKIC_FAMILY,TYPOLOGY,影響,典型的なSOV語順・膠着語・母音調和の事例として言語類型論で広く参照される（アルタイ諸語という系統仮説は論争あり）。,W-612,1963,確定,"Frequently cited in typology for SOV order, agglutination, and vowel harmony; Altaic genetic link disputed."
+URALIC_FAMILY,TYPOLOGY,影響,豊富な格体系・膠着構造・母音調和が類型論的比較の代表例となっている。,W-612,1963,確定,Core typological exemplar for agglutinative case morphology and vowel harmony.
+BASQUE,LATIN_ROMANCE,借用,長期間の地理的接触によりラテン語・ロマンス諸語から多数の語彙を借用（系統関係はなし）。,W-612,1545,推定,"Extensive lexical borrowing from Latin and Romance through proximity, without genetic kinship."
+BASQUE,TYPOLOGY,影響,ヨーロッパでは極めて稀な能格・絶対格言語の事例として類型論・文法研究で重要視される。,W-612,1963,確定,Landmark European example of ergative-absolutive alignment in linguistic typology.
+TURKIC_FAMILY,JAPANESE_BRANCH,影響,語順や膠着性などの類型的類似が「アルタイ諸語仮説」で議論されてきたが、系統関係には強い論争あり（系譜ではなく類型比較の参考線）。,W-612,1963,推定,"Typological similarities fueled the Altaic hypothesis, but genetic kinship with Japonic is strongly disputed (not a lineage edge)."
+GREENBERG,NIGER_CONGO,確立,Greenbergの1963年の分類が広義の枠組みを提示した。周縁の全所属を確立した意味ではない。,W-613,1963,確定,Greenberg set out the broad classification in 1963; this does not settle all membership.
+NIGER_CONGO,ATLANTIC_CONGO,系譜,広義分類の中核として表示。論争あり：周縁諸群の包含や上位の樹形は同一でない。,W-613,2022,推定,Shown as the central grouping in broad Niger–Congo; peripheral membership and the wider tree are disputed.
+ATLANTIC_CONGO,NARROW_BANTU,系譜,狭義バントゥはベヌエ・コンゴおよびバントイドを介した下位群。中間階層を省略。,W-613,2022,推定,Narrow Bantu is nested through Benue–Congo and Bantoid; intermediate levels are omitted.
+NARROW_BANTU,ZULU,系譜,ズールー語はングニ系のバントゥ語。ングニを省略。,W-613,2022,推定,Zulu is an Nguni Bantu language; Nguni is omitted as an intermediate level.
+KHOEKHOE,CLICK_CONSONANTS,派生,LadefogedとTraillがNama資料の吸着音を音声学的に記載。,W-613,1984,確定,Ladefoged and Traill described clicks using Nama data.
+CLICK_CONSONANTS,ZULU,借用,接触により祖ングニ系に取り込まれた音を継承したとする分析。特定の供給言語・時期には論争あり。,W-613,2022,推定,Analysis traces the clicks to contact in ancestral Nguni; the precise donor and timing are disputed.
+NARROW_BANTU,BANTU_NOUN_CLASSES,派生,バントゥ語Fweの文法に名詞クラスと一致の実例。数や形の一律性は主張しない。,W-613,2022,推定,"The Fwe grammar illustrates noun classes and agreement, not a uniform inventory for all Bantu languages."
+ZULU,BANTU_NOUN_CLASSES,派生,isiZuluの名詞クラスと一致の例。数や形の普遍化はしない。,W-613,2016,推定,"The study illustrates noun class agreement in isiZulu, without universalizing its specific inventory."
+QUECHUA_LANGUAGES,SANTO_TOMAS_QUECHUA_GRAMMAR,確立,標題と書誌がケチュア語文法書と刊年を示す。現代全変種の記述ではない。,W-613,1560,確定,The catalogue dates a Quechua grammar; it does not cover all modern varieties.
+NAHUATL,MOLINA_NAHUATL_VOCABULARY,確立,Huntingtonの現物画像と書誌がナワトル語・スペイン語と1571年刊を示す。,W-613,1571,確定,The Huntington facsimile and catalogue identify Nahuatl and Spanish and date the printing to 1571.
+LATIN_ALPHABET,SANTO_TOMAS_QUECHUA_GRAMMAR,可能にした,文献に採用されたラテン字表記。ケチュア語の系譜とは無関係。,W-613,1560,確定,"Latin letters used in the printed grammar, not a claim about the ancestry of Quechua."
+LATIN_ALPHABET,MOLINA_NAHUATL_VOCABULARY,可能にした,現物画像でナワトル語のラテン字表記を確認できる。,W-613,1571,確定,The facsimile shows Nahuatl transcribed with Latin letters.
+KNOROZOV_MAYA_1952,MAYA_GLYPHIC_WRITING,確立,1952年論文がマヤ文字の音価の分析を進めた。単独で完全解読したという辺ではない。,W-613,1952,確定,"The 1952 article advanced phonetic analysis, not a claim of complete decipherment by one person."
+PROSKOURIAKOFF_MAYA_1960,MAYA_GLYPHIC_WRITING,確立,ピエドラス・ネグラス碑文の日付配列から統治者の生涯を論じた。,W-613,1960,確定,Patterns of dates in the Piedras Negras inscriptions were interpreted as rulers' life events.
+SEQUOYAH,CHEROKEE_SYLLABARY,確立,米議会図書館はセコイアが1821年に考案した音節文字を1828年創刊紙が用いたと記載。,W-613,1821,確定,The Library of Congress dates Sequoyah's syllabary to 1821 and its use in the newspaper to 1828.
+OCEANIC_LANGUAGES,POLYNESIAN_LANGUAGES,系譜,Blustの比較分類でポリネシア諸語はオセアニックの下位群。中間群を省略。,W-613,2013,推定,Blust classifies Polynesian within Oceanic; intermediate groups are omitted.
+POLYNESIAN_LANGUAGES,NEW_ZEALAND_MAORI,系譜,東部ポリネシアのニュージーランド・マオリ語。中間群を省略。,W-613,2013,推定,New Zealand Māori belongs to Eastern Polynesian; intermediate groups are omitted.
+POLYNESIAN_LANGUAGES,HAWAIIAN_LANGUAGE,系譜,東部ポリネシアのハワイ語。マオリ語からの派生ではない。,W-613,2013,推定,Hawaiian belongs to Eastern Polynesian; it is not derived from Māori.
+BAUDOUIN_DE_COURTENAY,PHONEME,確立,カザン学派（ボードゥアンと弟子クルシェフスキ）が1870年代末〜80年代に音素の概念を練り上げた,W-614,1880,推定,The Kazan school (Baudouin and his student Kruszewski) developed the concept of the phoneme in the late 1870s–1880s
+SAUSSURE,PRAGUE_LINGUISTIC_CIRCLE,影響,プラハ学派は『一般言語学講義』の体系観を出発点の一つとした,W-614,1926,推定,The Prague School took the systemic view of the Course in General Linguistics as one of its starting points
+JAKOBSON,PRAGUE_LINGUISTIC_CIRCLE,確立,1926年、マテジウスらとともにプラハ言語学サークルを創設した,W-614,1926,確定,Co-founded the Prague Linguistic Circle in 1926 with Mathesius and others
+PRAGUE_LINGUISTIC_CIRCLE,STRUCTURAL_LINGUISTICS,確立,1928年ハーグの第1回国際言語学者会議での提案と1929年の『プラハ・テーゼ』が、構造主義の音韻論を打ち出した,W-614,1929,確定,"Its proposals at the First International Congress of Linguists (The Hague, 1928) and the 1929 Prague Theses launched structuralist phonology"
+PHONEME,PRINCIPLES_OF_PHONOLOGY,可能にした,トルベツコイは音素の概念を土台に、音韻の対立を体系的に分類した,W-614,1939,確定,Trubetzkoy built on the phoneme concept to classify phonological oppositions systematically
+TRUBETZKOY,PRINCIPLES_OF_PHONOLOGY,確立,没後の1939年に『音韻論の原理』として刊行された,W-614,1939,確定,Published posthumously in 1939 as Grundzüge der Phonologie
+TRUBETZKOY,MARKEDNESS,確立,1930年のヤコブソン宛ての書簡と1931年の論文で、有標・無標の対立を示した（『原理』で体系化）,W-614,1931,推定,"Introduced the marked/unmarked opposition in a 1930 letter to Jakobson and a 1931 paper, systematized in the Grundzüge"
+JAKOBSON,DISTINCTIVE_FEATURES,確立,ヤコブソン、ファント、ハレ『音声分析序説』（1952年）で二項の弁別素性の体系を示した,W-614,1952,確定,"Jakobson, Fant and Halle's Preliminaries to Speech Analysis (1952) set out a system of binary distinctive features"
+HALLE,DISTINCTIVE_FEATURES,確立,同じく『音声分析序説』（1952年）の共著者,W-614,1952,確定,Co-author of the same Preliminaries to Speech Analysis (1952)
+JAKOBSON,HALLE,師弟,ハレは1955年、ヤコブソンのもとでハーバード大学の博士号を取得した,W-614,1955,確定,Halle earned his Harvard PhD under Jakobson in 1955
+CHOMSKY,SPE,確立,ハレとの共著『英語の音型』（1968年）,W-614,1968,確定,Co-authored The Sound Pattern of English (1968) with Halle
+HALLE,SPE,確立,チョムスキーとの共著『英語の音型』（1968年）,W-614,1968,確定,Co-authored The Sound Pattern of English (1968) with Chomsky
+GENERATIVE_GRAMMAR,SPE,派生,生成文法の規則体系の考え方を音韻に適用した,W-614,1968,確定,Applied the rule-system approach of generative grammar to phonology
+DISTINCTIVE_FEATURES,SPE,可能にした,SPE は音を弁別素性の束として表し、その上で規則を書いた,W-614,1968,確定,SPE represented sounds as bundles of distinctive features and wrote its rules over them
+MARKEDNESS,SPE,影響,SPE 第9章が有標性の理論を音韻規則の評価に取り入れた,W-614,1968,確定,Chapter 9 of SPE brought markedness theory into the evaluation of phonological rules
+BREAL,SEMANTICS_BREAL,確立,1883年に「意味論（sémantique）」の語を用い、1897年の『意味論』で意味変化の法則を論じた,W-614,1897,確定,Used the term sémantique in 1883 and discussed laws of semantic change in his Essai de sémantique (1897)
+CONCEPTUAL_METAPHOR,SEMANTICS_BREAL,影響,スウィーツァー『語源から語用論へ』（1990年）が、概念メタファーで意味変化の方向を説明した,W-614,1990,確定,Sweetser's From Etymology to Pragmatics (1990) explained the direction of semantic change through conceptual metaphor
+GRICE,COOPERATIVE_PRINCIPLE,確立,1967年のウィリアム・ジェームズ講義、1975年刊の論文「論理と会話」で示した,W-614,1975,確定,Presented in his 1967 William James Lectures and the paper 'Logic and Conversation' published in 1975
+COOPERATIVE_PRINCIPLE,RELEVANCE_THEORY,派生,スペルベルとウィルソン『関連性』（1986年）がグライスの公準を関連性の原理に組み替えた,W-614,1986,確定,Sperber and Wilson's Relevance (1986) reworked Grice's maxims into a principle of relevance
+LAKOFF,CONCEPTUAL_METAPHOR,確立,ジョンソンとの共著『レトリックと人生』（1980年）,W-614,1980,確定,Co-authored Metaphors We Live By (1980) with Mark Johnson
+LAKOFF,COGNITIVE_LINGUISTICS,確立,『認知意味論』（1987年）で認知言語学の枠組みを示した（ラネカーらと並ぶ創始者の一人）,W-614,1987,確定,"Laid out the framework in Women, Fire, and Dangerous Things (1987); one of its founders alongside Langacker and others"
+CONCEPTUAL_METAPHOR,COGNITIVE_LINGUISTICS,可能にした,比喩を思考の仕組みとみる見方が、認知言語学の柱の一つになった,W-614,1987,推定,The view of metaphor as a mechanism of thought became one of the pillars of cognitive linguistics
+GENERATIVE_GRAMMAR,COGNITIVE_LINGUISTICS,影響,1960〜70年代の生成意味論の論争を経て、生成文法に対抗する形で成立した（反発を含む影響）,W-614,1987,推定,Took shape in opposition to generative grammar after the generative semantics dispute of the 1960s–70s; influence that includes reaction
+LABOV,VARIATIONIST_SOCIOLINGUISTICS,確立,『ニューヨーク市における英語の社会的階層化』（1966年）,W-614,1966,確定,The Social Stratification of English in New York City (1966)
+LANGUE_PAROLE,VARIATIONIST_SOCIOLINGUISTICS,影響,ワインライク、ラボフ、ハーツォグ「言語変化理論の経験的基礎」（1968年）が、ラングを均質とする前提を退け、変異を体系の一部とした（反発を含む影響）,W-614,1968,確定,"Weinreich, Labov and Herzog's 'Empirical Foundations for a Theory of Language Change' (1968) rejected the assumption of a homogeneous langue and made variation part of the system; influence that includes reaction"
+AUSTRONESIAN_FAMILY,OCEANIC_LANGUAGES,系譜,オーストロネシア語族のうち大洋州に広がった諸語は、オセアニア諸語として下位分類される（中間段階は省略）。,,2013,推定,Oceanic is a subgroup of Austronesian (intermediate groupings omitted).
+SEMANTICS_BREAL,COOPERATIVE_PRINCIPLE,影響,語用論は、文の意味だけでは決まらない話し手の意味を扱う領域として意味論に隣接して成立し、グライスは文の意味と話者の意味を区別した。,,1975,確定,Pragmatics grew up beside semantics as the study of speaker meaning beyond sentence meaning; Grice distinguished sentence meaning from speaker meaning.
