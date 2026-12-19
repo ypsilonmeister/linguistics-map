@@ -135,3 +135,75 @@ LABOV,VARIATIONIST_SOCIOLINGUISTICS,確立,『ニューヨーク市における�
 LANGUE_PAROLE,VARIATIONIST_SOCIOLINGUISTICS,影響,ワインライク、ラボフ、ハーツォグ「言語変化理論の経験的基礎」（1968年）が、ラングを均質とする前提を退け、変異を体系の一部とした（反発を含む影響）,W-614,1968,確定,"Weinreich, Labov and Herzog's 'Empirical Foundations for a Theory of Language Change' (1968) rejected the assumption of a homogeneous langue and made variation part of the system; influence that includes reaction"
 AUSTRONESIAN_FAMILY,OCEANIC_LANGUAGES,系譜,オーストロネシア語族のうち大洋州に広がった諸語は、オセアニア諸語として下位分類される（中間段階は省略）。,,2013,推定,Oceanic is a subgroup of Austronesian (intermediate groupings omitted).
 SEMANTICS_BREAL,COOPERATIVE_PRINCIPLE,影響,語用論は、文の意味だけでは決まらない話し手の意味を扱う領域として意味論に隣接して成立し、グライスは文の意味と話者の意味を区別した。,,1975,確定,Pragmatics grew up beside semantics as the study of speaker meaning beyond sentence meaning; Grice distinguished sentence meaning from speaker meaning.
+PHOENICIAN_ALPHABET,ARAMAIC_ALPHABET,系譜,アラム文字はフェニキア文字から分岐し、古代近東の行政・商業で広く用いられた,"""""",-800,推定,Aramaic branched from the Phoenician alphabet and spread across ancient Near Eastern administration and trade.
+ARAMAIC_ALPHABET,HEBREW_ALPHABET,系譜,方形体のヘブライ文字は帝国アラム文字の書体に由来する,"""""",-200,推定,Square Hebrew script developed directly from Imperial Aramaic letter forms.
+ARAMAIC_ALPHABET,NABATAEAN_ALPHABET,派生,ナバテア文字はアラム文字の地域変種から草書的に派生した,"""""",-150,推定,Nabataean evolved as a cursive regional derivative of Aramaic.
+NABATAEAN_ALPHABET,ARABIC_ALPHABET,系譜,アラビア文字はナバテア文字の連結草書体から発展したとする説が有力（シリア文字影響を含む細部は論争あり）,"""""",400,推定,Arabic is widely derived from cursive Nabataean; details including possible Syriac influence remain debated.
+ARAMAIC_ALPHABET,SYRIAC_ALPHABET,派生,シリア文字はアラム文字の地域的発展として成立した,"""""",100,推定,Syriac developed regionally from Aramaic.
+SYRIAC_ALPHABET,OLD_UYGHUR_SCRIPT,系譜,シリア文字はソグド文字を経て古ウイグル文字へ継承された,"""""",800,推定,Syriac script passed via Sogdian into the Old Uyghur alphabet.
+OLD_UYGHUR_SCRIPT,MONGOLIAN_SCRIPT,系譜,モンゴル文字は13世紀初頭に古ウイグル文字を採用・適応させて成立した,"""""",1204,推定,The Mongolian script was adapted directly from the Old Uyghur alphabet in the early 13th century.
+ARAMAIC_ALPHABET,BRAHMI_SCRIPT,派生,ブラーフミー文字はアラム文字に由来するという説が有力だが、インダス文字起源説・独自創製説もあり論争あり,"""""",-250,推定,"Many scholars derive Brahmi from Aramaic, though Indus-script or independent-origin hypotheses remain debated."
+BRAHMI_SCRIPT,DEVANAGARI,系譜,デーヴァナーガリーはブラーフミー文字からグプタ文字等を介して発展した,"""""",1000,推定,Devanagari descends from Brahmi through Gupta and Siddhamatrika scripts.
+BRAHMI_SCRIPT,THAI_SCRIPT,系譜,タイ文字は南インド系ブラーフミー文字がクメール文字を経由して東南アジアに適応したもの,"""""",1283,推定,Thai descends from Brahmi via Old Khmer script conventions.
+GREEK_ALPHABET,GLAGOLITIC_ALPHABET,影響,キュリロスらはギリシア文字の知見と表記構造を踏まえ、グラゴル文字を創案した,"""""",863,確定,Cyril drew on Greek literacy and alphabetic principles when devising Glagolitic.
+GREEK_ALPHABET,CYRILLIC_ALPHABET,系譜,キリル文字はギリシア文字の大文字体を基礎として成立した,"""""",900,推定,Cyrillic was based directly on Greek uncial letter forms.
+GLAGOLITIC_ALPHABET,CYRILLIC_ALPHABET,影響,スラヴ語固有音を表す追加字の一部はグラゴル文字から取り入れられた,"""""",900,推定,Several extra letters for Slavic sounds were drawn from Glagolitic.
+GREEK_ALPHABET,OLD_ITALIC_SCRIPTS,系譜,古イタリア文字は西方ギリシア文字の伝播から成立した,"""""",-700,推定,Old Italic scripts descended from Western Greek alphabets.
+OLD_ITALIC_SCRIPTS,LATIN_ALPHABET,系譜,ラテン文字はエトルリア文字を含む古イタリア文字から派生した,"""""",-700,推定,The Latin alphabet evolved from Etruscan and Old Italic models.
+OLD_ITALIC_SCRIPTS,RUNIC_ALPHABET,派生,ルーン文字は古イタリア文字（北エトルリア系）を祖とする説が有力だが、ラテン文字・ギリシア文字起源説もあり論争あり,"""""",150,推定,"Runic is widely linked to Old Italic (North Etruscan) alphabets, though Latin and Greek origin theories remain debated."
+GREEK_ALPHABET,ARMENIAN_ALPHABET,影響,メスロプ・マシュトツはギリシア文字の母音表記・配列を参照してアルメニア文字を設計した,"""""",405,確定,Mesrop Mashtots consulted Greek alphabetic structure when inventing the Armenian script.
+GREEK_ALPHABET,GEORGIAN_SCRIPT,影響,グルジア文字はギリシア文字の配列・母音体系から影響を受けたとする説が多い（アルメニア文字との先後や独自性は論争あり）,"""""",430,推定,Georgian shows structural parallels with Greek order; priority and relationship to Armenian remain debated.
+PROTO_SINAITIC,GE_EZ_SCRIPT,系譜,ゲエズ文字は原シナイ文字に遡る南アラビア文字系に由来する（分岐年代や直接経路の細部は論争あり）,"""""",-100,推定,"Ge'ez derives from Ancient South Arabian, ultimately linked to Proto-Sinaitic; exact dating and transmission remain debated."
+SEJONG_THE_GREAT,HANGUL,確立,世宗は1443年に訓民正音（ハングル）を創製し、1446年に頒布した,"""""",1443,確定,King Sejong created Hunminjeongeum (Hangul) in 1443 and promulgated it in 1446.
+KANJI,HANGUL,影響,ハングルは音節単位のブロック配置や漢文音韻学（反切等）の文脈下で創製された。なお字形の一部でパスパ文字等の影響説は論争あり,"""""",1443,推定,Hangul was created within a Sinographic phonological culture using syllable blocks; possible glyph influence from 'Phags-pa remains debated.
+GREEK_ALPHABET,SYRIAC_ALPHABET,影響,シリア文字の一部書体（エストランゲロ後の母音符号など）にはギリシア語由来の母音記号体系が影響した,"""""",700,推定,Later Syriac vocalization marks borrowed Greek vowel letter shapes.
+DEVANAGARI,HANGUL,影響,ハングル創製時に仏教音韻学（悉曇・デーヴァナーガリー系五十音的配列）の間接的知見が関与したとする説があるが論争あり,"""""",1443,推定,"Some scholars propose indirect influence of Indic phonological taxonomy (Siddham) on Hangul's creation, though this remains debated."
+MEILLET,GRAMMATICALIZATION,確立,ミエは独立語が文法的要素となる過程を論じた。先行する観察まで否定しない。,W-619,1912,確定,Meillet formulated the process by which independent words become grammatical elements.
+PAUL_HOPPER,HOPPER_GRAMMATICALIZATION_PRINCIPLES,確立,1991年論文で層化・分岐・持続などの原則を提案した。,W-619,1991,確定,"The 1991 paper proposes layering, divergence and persistence, among other principles."
+GRAMMATICALIZATION,HOPPER_GRAMMATICALIZATION_PRINCIPLES,派生,文法化のごく初期も記述できるよう、一般概念を原則の組に具体化した。,W-619,1991,確定,Develops a set of principles to describe early stages of grammaticalization.
+PAUL_HOPPER,HOPPER_TRAUGOTT_GRAMMATICALIZATION,確立,トラゴットと共著で文法化研究を体系的に概説した。,W-619,1993,確定,Coauthored a systematic synthesis with Traugott.
+ELIZABETH_TRAUGOTT,HOPPER_TRAUGOTT_GRAMMATICALIZATION,確立,ホッパーと共著で意味・語用の変化を含む研究を整理した。,W-619,1993,確定,Coauthored a synthesis including meaning and pragmatic change.
+GRAMMATICALIZATION,HOPPER_TRAUGOTT_GRAMMATICALIZATION,影響,文法化研究の蓄積がこの共著の出発点。変化の方向性の一般化には論争あり。,W-619,1993,確定,Prior work grounds the book; the generality of directionality is debated.
+GENERATIVE_GRAMMAR,STANDARD_THEORY_SYNTAX,派生,生成文法の枠内で基底と変形の関係を組み直した。,W-619,1965,確定,Reworks base and transformations within generative grammar.
+CHOMSKY,STANDARD_THEORY_SYNTAX,確立,著書で当時の理論モデルを提示した。,W-619,1965,確定,Presented the model in Aspects of the Theory of Syntax.
+GENERATIVE_GRAMMAR,GOVERNMENT_BINDING,派生,生成文法の内部で統率・束縛などのモジュールを組み合わせた。,W-619,1981,確定,Develops a modular approach to government and binding within generative grammar.
+GOVERNMENT_BINDING,CHOMSKY_BARRIERS,派生,統率と移動の局所性の扱いを再検討した。,W-619,1986,確定,Revisits locality constraints on government and movement.
+GOVERNMENT_BINDING,MINIMALIST_PROGRAM,影響,先行する枠組みを前提に、必要な装置を再検討した。理論上の個々の提案には論争あり。,W-619,1995,確定,Reassesses machinery of the preceding framework; individual proposals remain debated.
+CHOMSKY,MINIMALIST_PROGRAM,確立,著書として研究計画を提示した。単一の確立済み文法を指さない。,W-619,1995,確定,"The book presents a program, not a settled single grammar."
+GREENBERG,GREENBERG_WORD_ORDER,確立,比較標本から語順の含意的傾向を提示した。全言語での例外なしを保証しない。,W-619,1963,確定,"The sample motivates implicational patterns, not guaranteed exceptionless rules."
+GREENBERG_WORD_ORDER,TYPOLOGY,影響,語順の比較が類型論における文法的普遍性の具体的な研究例になった。,W-619,1963,確定,Word-order comparison became a concrete case of researching grammatical universals.
+LUCIEN_TESNIERE,DEPENDENCY_SYNTAX_TESNIERE,確立,死後刊行の主著が語の依存を中心とする分析を提示した。,W-619,1959,確定,His posthumous book presents syntax centered on dependencies.
+LUCIEN_TESNIERE,VERBAL_VALENCY,確立,動詞の参与者を結合価として体系に組み込んだ。,W-619,1959,確定,The book systematizes verbal arguments using valency.
+VERBAL_VALENCY,DEPENDENCY_SYNTAX_TESNIERE,可能にした,結合価を使い、依存構造の中で動詞が許す項を明示する。,W-619,1959,確定,Valency specifies a verb's licensed arguments in the dependency structure.
+CONSTRUCTION_GRAMMAR,ADELE_GOLDBERG,影響,既存の構文文法を項構造の研究に展開。理論ごとの抽象度には論争あり。,W-619,1995,確定,Applies constructional analysis to argument structure; levels of abstraction are debated.
+CONSTRUCTION_GRAMMAR,COGNITIVE_LINGUISTICS,影響,項構造構文の分析は認知言語学系の研究に加わった。ただし構文文法の全流派を包含しない。,W-619,1995,確定,Argument-structure constructions inform cognitive-linguistic research; not all constructionist frameworks are subsumed.
+COGNITIVE_LINGUISTICS,BYBEE_USAGE_BASED_GRAMMAR,影響,認知と実際の使用を結び、頻度・類推などの一般過程を扱う。認知言語学全体の単一モデルではない。,W-619,2010,確定,Connects cognition and usage via processes such as frequency and analogy rather than defining one model for the whole field.
+TOKIEDA_MOTOKI,TOKIEDA_LANGUAGE_PROCESS,確立,国語学原論で自説をまとめた。,W-619,1941,確定,Set out the theory in his 1941 book.
+SAUSSURE,TOKIEDA_LANGUAGE_PROCESS,影響,ソシュール的な言語観への批判を通じて独自の過程説を組んだ。対立を含む影響。,W-619,1941,確定,Developed a contrasting process view through criticism of a Saussurean conception.
+HASHIMOTO_SHINKICHI,HASHIMOTO_GRAMMAR,確立,国語法要説を文献上の基準に採る。後の教科書への採用とは別。,W-619,1934,確定,"Uses the 1934 grammar as a documentary anchor, distinct from later school adoption."
+KANJI,IDU_SCRIPT,派生,漢字の音と訓を借り、朝鮮語の語順で書く方式として生まれた,W-620,600,推定,It arose by borrowing the sounds and meanings of Chinese characters to write in Korean word order
+IDU_SCRIPT,KOREAN_LANGUAGE,可能にした,訓民正音より前の朝鮮語は、吏読や郷札などの借字表記によって記録された,W-620,700,推定,"Before the Hunminjeongeum, Korean was recorded through borrowed-character systems such as Idu and Hyangchal"
+KANJI,KOREAN_LANGUAGE,借用,朝鮮語の語彙の半分以上を漢字語が占める,W-620,600,推定,Sino-Korean words make up more than half of the Korean vocabulary
+AUSTROASIATIC_FAMILY,VIETNAMESE,系譜,ベトナム語はオーストロアジア語族のベト・ムオン語群に属するとするのが通説（中間段階は省略）,W-620,1954,確定,Vietnamese is generally placed in the Vietic branch of Austroasiatic (intermediate groupings omitted)
+HAUDRICOURT,TONOGENESIS,確立,「ベトナム語の声調の起源について」（1954年）,W-620,1954,確定,'On the origin of tones in Vietnamese' (1954)
+TONOGENESIS,VIETNAMESE,可能にした,声調が語末子音の消失から生じたと示したことで、声調をもつベトナム語を声調のないモン・クメール諸語と同系とみなすことが可能になった,W-620,1954,確定,Showing that tones arose from lost final consonants made it possible to relate tonal Vietnamese to non-tonal Mon-Khmer languages
+KANJI,CHU_NOM,派生,漢字をそのまま借りたり、音と意味を表す漢字を組み合わせたりして新しい字を作った,W-620,1200,推定,New characters were made by borrowing Chinese characters or combining ones for sound and meaning
+CHU_NOM,VIETNAMESE,可能にした,漢文ではなくベトナム語そのものを書き留める手段になり、詩や物語が字喃で書かれた,W-620,1200,推定,"It gave a way to write Vietnamese itself rather than Classical Chinese, and poems and tales were written in it"
+LATIN_ALPHABET,CHU_QUOC_NGU,派生,ラテン文字に補助記号を加え、声調と母音の区別を書き分けた。綴りはポルトガル語の綴りを参照した,W-620,1651,確定,Latin letters with added diacritics mark tones and vowel distinctions; the spelling drew on Portuguese conventions
+ALEXANDRE_DE_RHODES,CHU_QUOC_NGU,確立,『ベトナム語・ポルトガル語・ラテン語辞典』（1651年）。先行する宣教師たちの表記を集成したもので、単独の発明ではない,W-620,1651,確定,"Dictionarium Annamiticum Lusitanum et Latinum (1651), which consolidated earlier missionaries' spellings rather than inventing them alone"
+INDO_IRANIAN,THAI_LANGUAGE,借用,上座部仏教を通じて、パーリ語とサンスクリットから宗教・学術・王室の語彙を多く取り入れた,W-620,1292,推定,"Through Theravada Buddhism, Thai took much religious, learned and royal vocabulary from Pali and Sanskrit"
+THAI_SCRIPT,THAI_LANGUAGE,可能にした,ラームカムヘーン王碑文がタイ語の最初期の記録とされる（碑文の真贋は論争あり）,W-620,1292,推定,The Ram Khamhaeng inscription is held to be the earliest record of Thai (its authenticity is disputed)
+FRENCH_SIGN_LANGUAGE,ASL,系譜,フランスのろう教師クレールが1817年にハートフォードのろう学校で教え、フランス手話が各地の手話と混ざってアメリカ手話が成立した,W-620,1817,確定,"The French deaf teacher Clerc taught at the Hartford school from 1817, and French Sign Language mixed with local signing to form ASL"
+STOKOE,SIGN_LANGUAGE_LINGUISTICS,確立,『手話の構造』（1960年）,W-620,1960,確定,Sign Language Structure (1960)
+PHONEME,SIGN_LANGUAGE_LINGUISTICS,影響,ストーキーは音素の考え方にならい、手話の最小単位（手の形・位置・動き）を「キリーム」と名づけて分析した,W-620,1960,確定,"On the model of the phoneme, Stokoe named the minimal units of signs (handshape, location, movement) 'cheremes'"
+ASL,SIGN_LANGUAGE_LINGUISTICS,可能にした,ストーキーの分析はギャローデット大学で使われていたアメリカ手話を対象にした,W-620,1960,確定,Stokoe's analysis was based on the American Sign Language used at Gallaudet
+NEOGRAMMARIANS,PIDGIN_CREOLE,影響,シューハルトは「音韻法則について　青年文法学派に反対して」（1885年）で例外なき音韻法則を批判し、言語の混合を研究の対象にした（反発を含む影響）,W-620,1885,確定,"In 'On sound laws: against the Neogrammarians' (1885), Schuchardt attacked exceptionless sound laws and made language mixture a subject of study; influence that includes reaction"
+GERMANIC_BRANCH,TOK_PISIN,借用,語彙の大部分を英語から取っている,W-620,1880,推定,Most of its vocabulary comes from English
+OCEANIC_LANGUAGES,TOK_PISIN,影響,トライ語など地元のオセアニア諸語が、包括・除外の「私たち」の区別などの文法に基層として影響した,W-620,1880,推定,"Local Oceanic languages such as Tolai shaped parts of its grammar as a substrate, such as the inclusive and exclusive 'we'"
+PIDGIN_CREOLE,LANGUAGE_BIOPROGRAM,影響,クレオールが成立のいきさつの違いを越えて似通うことを、生得的な文法で説明しようとした,W-620,1981,確定,It tried to explain why creoles resemble each other despite different histories by appeal to innate grammar
+GENERATIVE_GRAMMAR,LANGUAGE_BIOPROGRAM,影響,言語能力が生得的だとする生成文法の考えを下敷きにした（仮説そのものは論争あり）,W-620,1981,確定,It built on generative grammar's view that the language faculty is innate (the hypothesis itself is disputed)
+ZAMENHOF,ESPERANTO,確立,『第一書』（1887年）,W-620,1887,確定,Unua Libro (1887)
+LATIN_ROMANCE,ESPERANTO,借用,語根の多くをラテン語とロマンス諸語から取った,W-620,1887,確定,Many of its roots come from Latin and the Romance languages
+GERMANIC_BRANCH,ESPERANTO,借用,ドイツ語や英語などゲルマン語派からも語根を取った,W-620,1887,確定,It also took roots from Germanic languages such as German and English
+SAUSSURE,MEILLET,師弟,メイヨはパリでソシュールの講義を受けた弟子筋にあたり、比較文法と社会言語学を受け継いだ。,,1891,推定,Meillet studied under Saussure in Paris and inherited his comparative and social view of language.
+STRUCTURAL_LINGUISTICS,DEPENDENCY_SYNTAX_TESNIERE,派生,テニエールは自らの統語論を「構造統語論（syntaxe structurale）」と位置づけ、構造言語学の系譜の上で依存関係による文の記述を築いた。,,1959,確定,"Tesnière framed his syntax as ""structural syntax"", building a dependency-based description of the sentence within the structuralist tradition."
