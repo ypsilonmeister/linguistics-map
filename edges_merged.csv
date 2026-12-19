@@ -1,0 +1,68 @@
+始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
+CUNEIFORM,EGYPTIAN_HIEROGLYPHS,影響,メソポタミアの文字がエジプトの文字の成立を刺激したとする説（刺激伝播説）があるが、独立発生説もあり論争あり,,-3200,推定,Some hold that Mesopotamian writing stimulated the rise of Egyptian writing (stimulus diffusion); others argue for independent invention. Disputed.
+EGYPTIAN_HIEROGLYPHS,PROTO_SINAITIC,系譜,原シナイ文字はヒエログリフの字形を借り、その語頭の子音を表したとする頭音法の説明が通説（年代と経路の細部は論争あり）,,-1800,推定,The standard account holds that Proto-Sinaitic borrowed hieroglyphic shapes for their initial consonants (acrophony); its dating and route remain debated.
+HITTITE,CUNEIFORM,借用,アナトリアのヒッタイト語は、メソポタミアの楔形文字を取り入れて記された。,,-1600,推定,Hittite was written in cuneiform adopted from Mesopotamia.
+PROTO_INDO_EUROPEAN,HITTITE,系譜,インド・ヨーロッパ祖語から最初に分岐した可能性が高いアナトリア語派に属する（分岐モデル細部は論争あり）。,,-1600,推定,"Belongs to the Anatolian branch, widely seen as earliest split from PIE; details debated."
+PROTO_INDO_EUROPEAN,INDO_IRANIAN,系譜,インド・ヨーロッパ祖語からインド・イラン祖語を経て分岐。,,-1500,推定,Descended from PIE via Proto-Indo-Iranian.
+LINEAR_B,ANCIENT_GREEK,系譜,線文字Bは、古典ギリシア語の祖先段階にあたるミケーネ・ギリシア語を記した最古のギリシア語の文字資料。,,-1450,確定,"Linear B records Mycenaean Greek, the earliest attested stage of Greek."
+PROTO_INDO_EUROPEAN,ANCIENT_GREEK,系譜,インド・ヨーロッパ祖語からヘレニック語派として分岐。,,-1400,推定,Descended from PIE as the Hellenic branch.
+PROTO_SINAITIC,PHOENICIAN_ALPHABET,系譜,原カナン文字を経てフェニキア文字に至る,,-1050,推定,Leads to the Phoenician alphabet by way of Proto-Canaanite.
+PHOENICIAN_ALPHABET,GREEK_ALPHABET,系譜,ギリシア人がフェニキア文字を借用し、一部の字を母音字に転用した,,-800,推定,The Greeks borrowed the Phoenician letters and repurposed some of them as vowels.
+GREEK_ALPHABET,LATIN_ALPHABET,系譜,西方系のギリシア文字がエトルリア文字を経てローマに伝わった,,-700,推定,A western variety of the Greek alphabet reached Rome by way of Etruscan.
+PROTO_INDO_EUROPEAN,LATIN_ROMANCE,系譜,イタリック語派（ラテン語）を経てロマンス諸語へ分岐。,,-600,推定,Descended from PIE via the Italic branch (Latin) into Romance languages.
+PROTO_INDO_EUROPEAN,GERMANIC_BRANCH,系譜,比較方法によりインド・ヨーロッパ祖語から分岐した語派として再建。,,-500,推定,Reconstructed via the comparative method as descending from PIE.
+ORACLE_BONE,KANJI,系譜,甲骨文字は金文・篆書を経て、秦の小篆による統一へ連なる,,-221,推定,Oracle bone script leads through bronze inscriptions and seal script to the Qin unification in small seal script.
+KANJI,KANJI_IN_JAPAN,系譜,中国で成立した漢字が日本列島へ伝わり、列島の文字運用の出発点になった。,,475,推定,"Chinese characters, developed in China, were transmitted to the Japanese archipelago and became the starting point of writing there."
+PROTO_INDO_EUROPEAN,SLAVIC_BRANCH,系譜,インド・ヨーロッパ祖語からバルト・スラヴ系を経て分岐（細部の時期は論争あり）。,,500,推定,Descended from PIE through Balto-Slavic; exact branching timeline debated.
+KANJI_IN_JAPAN,ON_READINGS,借用,漢字とともに中国語由来の読みが複数の時期・経路から入った。年は古い層の代理値。,,600,推定,Chinese-derived character readings were borrowed through multiple historical routes.
+PROTO_JAPONIC,JAPANESE_BRANCH,系譜,比較言語学で本土側と琉球側に共通祖先を再建。600は図示のみで厳密な分岐年代は論争あり。,,600,推定,Comparative reconstruction supports a shared ancestor; 600 is a display proxy and exact dating is debated.
+PROTO_JAPONIC,RYUKYUAN_LANGUAGES,系譜,琉球諸語は上代日本語からの派生ではなく、共通祖先から続く姉妹側。下位分類・厳密な年代には論争あり。,,600,推定,Ryukyuan and mainland Japanese are sister branches; finer subgrouping and exact dating are debated.
+JAPANESE_BRANCH,OLD_JAPANESE,系譜,同じ本土側のうち文献で確認できる歴史段階。日本語全体が712年に生まれたとの意味ではない。,,712,推定,"An attested historical stage within mainland Japanese, not the birth of the language in 712."
+KANJI_IN_JAPAN,MAN_YOGANA,派生,在来語などの音を表すため、漢字の音・訓を当てる表音用法が発達した。,,712,推定,Phonographic conventions developed by assigning character readings to Japanese syllables.
+MAN_YOGANA,JODAI_DISTINCT_KANA,可能にした,同じ現代音節に対応する一部の文字群を区別するため、書き分けが検出できる。正確な音価の推定とは別。,,712,推定,The phonograms let researchers detect spelling distinctions without resolving their precise historical sounds.
+MAN_YOGANA,KOJIKI_TEXT,可能にした,歌謡などの日本語音を漢字で記録する手段となった。文献全体が音仮名表記ではない。,,712,確定,"In songs and other passages, characters encode Japanese sounds; the entire text is not phonographic."
+OLD_JAPANESE,KOJIKI_TEXT,可能にした,上代語の歌謡が表音表記で記録され、言語史の実例となった。,,712,確定,Songs in Old Japanese were transcribed in phonograms and survive as historical evidence.
+KANJI_IN_JAPAN,KUN_READINGS,可能にした,受容した漢字の意味に対応する既存の和語を読みとして結び付けた。和語自体の借用ではない。,,825,推定,Adopted characters provided written forms for existing Japanese words; the words were not borrowed.
+AINU_LANGUAGE,JAPANESE_BRANCH,借用,日本語「ラッコ」はアイヌ語由来。1490頃は文献の「らっこの皮」の用例を目印とし、実際の借用年・経路を断定しない。,,1490,推定,"Japanese rakko ‘sea otter’ is of Ainu origin. A text from around 1490 attests the term for its fur, not the original borrowing event."
+RYUKYUAN_LANGUAGES,OMORO_SOSHI,可能にした,琉球側の古い歌謡のことばが王府の編纂物に記録された。記録年を言語成立年にはしない。,,1531,確定,The royal anthology preserves earlier Ryukyuan song language; its compilation does not date the branch's origin.
+AYUISHO,OLD_JAPANESE,影響,『あゆひ抄』は日本語の助詞・助動詞にあたる要素を「脚結」として分類した最初期の文法書で、後の国語文法研究の土台になった。,,1778,確定,"The Ayuishō, one of the earliest Japanese grammars, classified bound forms as ayuhi and laid groundwork for later grammatical study."
+FUJITANI_NARIAKIRA,AYUISHO,確立,成章が脚結を独自に分類して刊行。現代の助詞・助動詞の分類と完全に一致しない。,,1778,確定,"Fujitani published a classification of ayuhi, which is not identical to modern categories."
+WILLIAM_JONES,INDO_IRANIAN,影響,1786年の講演でサンスクリットと欧州古典語の共通起源仮説を提示し比較研究を促した。,,1786,確定,His 1786 address drew scholarly attention to Sanskrit's affinity with European classical languages.
+JODAI_DISTINCT_KANA,KOJIKIDEN,影響,「仮字の事」は二類に関わる観察史の一部。宣長がどこまで規則を捉えていたかは論争あり。,,1798,推定,The kana discussion belongs to the history of observing the distinction; its scope remains debated.
+KOJIKI_TEXT,KOJIKIDEN,影響,宣長は『古事記』本文を注釈し、仮名の使い分けを観察した。年は注釈全体の完成。,,1798,確定,The Kojiki is the object of Norinaga's commentary; the date is its overall completion.
+MOTOORI_NORINAGA,KANAZUKAI_OKU_NO_YAMAMICHI,影響,弟子の石塚龍麿が宣長の観察を受け継ぎ、複数の古典資料の用例を調べた。年は序。,,1798,確定,Norinaga's pupil Ishizuka extended the inquiry across multiple texts; the date is that of the preface.
+MOTOORI_NORINAGA,KOJIKIDEN,確立,宣長が著した注釈の完成。語の一部に見える区別の観察と体系化を同一視しない。,,1798,確定,Norinaga completed the commentary; his observations are not equated with a full systematization.
+GREEK_ALPHABET,ROSETTA_STONE,可能にした,碑文に並記されたギリシア語の本文が、ほかの二書体を読む手がかりになった,,1799,確定,The Greek version inscribed alongside the others provided the key to reading the two Egyptian scripts.
+FRANZ_BOPP,ANCIENT_GREEK,影響,ギリシア語活用をサンスクリット等と対照し印欧語対応を裏付けた。,,1816,確定,Compared Greek conjugations with Sanskrit to establish IE morphological correspondences.
+FRANZ_BOPP,INDO_IRANIAN,影響,サンスクリット動詞活用を欧州諸語と比較し比較文法を築いた。,,1816,確定,Used Sanskrit verbal morphology to anchor comparative Indo-European grammar.
+FRANZ_BOPP,PROTO_INDO_EUROPEAN,確立,比較文法の方法で印欧語族の系統的比較研究を確立した。,,1816,確定,Established comparative Indo-European grammar through systematic conjugation comparison.
+RASMUS_RASK,JACOB_GRIMM,影響,ラスクのゲルマン語子音対応の観察がグリムの体系化に影響した。,,1818,推定,Rask's observations of Germanic consonant shifts influenced Grimm's formulation.
+CHAMPOLLION,EGYPTIAN_HIEROGLYPHS,確立,1822年の『ダシエ氏への手紙』で表音記号の解読を発表した,,1822,確定,Announced the decipherment of the phonetic signs in his Lettre à M. Dacier (1822).
+GERMANIC_BRANCH,GRIMMS_LAW,派生,印欧祖語とゲルマン祖語の閉鎖音・摩擦音対応として定式化。,,1822,確定,Formulated as the systematic consonant shift separating Proto-Germanic from PIE.
+JACOB_GRIMM,GRIMMS_LAW,確立,『ドイツ語文法』第2版（1822）でゲルマン語子音推移を体系的に提示した。,,1822,確定,Systematically presented the Germanic consonant shift in Deutsche Grammatik (1822).
+ROSETTA_STONE,CHAMPOLLION,可能にした,シャンポリオンは碑文の王名（プトレマイオス）などを手がかりに表音記号を同定した,,1822,確定,Champollion identified phonetic signs starting from royal names such as Ptolemy on the stone.
+AUGUST_SCHLEICHER,GERMANIC_BRANCH,影響,系統樹モデル上でゲルマン語派の位置づけを明示した。,,1861,確定,Mapped Germanic's branching position within the PIE family tree.
+AUGUST_SCHLEICHER,PROTO_INDO_EUROPEAN,確立,系統樹モデル（Stammbaum）で印欧語族の分岐構造を提示した（波状説との併用は論争あり）。,,1861,確定,Visualized PIE diversification with the family tree model; balance with wave model debated.
+AUGUST_SCHLEICHER,SLAVIC_BRANCH,影響,バルト・スラヴ語の系統樹上の配置と歴史研究を推進した。,,1861,確定,Clarified Balto-Slavic placement in the Indo-European family tree.
+ANCIENT_GREEK,GRASSMANNS_LAW,派生,ギリシア語でも並行して生じた有気音異化現象として確認。,,1863,確定,Confirmed as a parallel aspiration dissimilation in Ancient Greek.
+INDO_IRANIAN,GRASSMANNS_LAW,派生,サンスクリット語の有気音重複の異化現象として定式化。,,1863,確定,Formulated from aspiration dissimilation attested in Sanskrit.
+GRIMMS_LAW,VERNERS_LAW,派生,グリムの法則の例外に見える有声化をアクセント位置で説明した補足法則。,,1875,確定,Supplemental law resolving apparent exceptions to Grimm's Law via accent placement.
+NEOGRAMMARIANS,VERNERS_LAW,影響,厳密な音法則研究の枠組みの中でヴェルネルの法則が中核的証拠として引用された。,,1876,確定,Cited as centerpiece evidence within the Neogrammarian framework.
+VERNERS_LAW,NEOGRAMMARIANS,可能にした,見かけの例外が規則で解消されたことが「音法則に例外なし」のテーゼを後押しした。,,1876,確定,Resolving apparent exceptions strongly supported the Neogrammarian regularity hypothesis.
+SAUSSURE,INTERNAL_RECONSTRUCTION,影響,『インド・ヨーロッパ諸語の原初的母音体系に関する覚え書』（1879年）が、内的再構の代表的な先例として挙げられる,,1879,推定,His 1879 Mémoire on the Proto-Indo-European vowel system is often cited as a classic early example of internal reconstruction.
+SAUSSURE,LARYNGEAL_THEORY,確立,1879年の『覚書』で内部再建により後の喉音に相当する共鳴音要素を仮定した。,,1879,確定,Proposed abstract coefficient elements via internal reconstruction in his 1879 Mémoire.
+SAUSSURE,PROTO_INDO_EUROPEAN,影響,喉音仮説が印欧祖語の母音交代（アプラウト）体系の理解を革新した。,,1879,確定,Laryngeal hypothesis reshaped the reconstruction of PIE ablaut and vocalism.
+SAUSSURE,LANGUE_PAROLE,確立,『一般言語学講義』（1916年、弟子のバイイとセシュエが講義ノートから編集）で提示された,,1916,確定,"Set out in the Course in General Linguistics (1916), edited from lecture notes by his students Bally and Sechehaye."
+SAUSSURE,SYNCHRONY_DIACHRONY,確立,同じく『一般言語学講義』（1916年）で、共時言語学と通時言語学の区別として示された,,1916,確定,Presented in the same Course (1916) as the distinction between synchronic and diachronic linguistics.
+HASHIMOTO_SHINKICHI,HASHIMOTO_KANA_PAPER,確立,橋本が『帝国文学』で検証結果を公表した。1949年は再録。,,1917,確定,Hashimoto published the analysis in 1917; 1949 is the reprint.
+HASHIMOTO_SHINKICHI,JODAI_DISTINCT_KANA,確立,用例照合と分類によって上代特殊仮名遣いの研究を体系化。関係年は初期論文の目印で、命名年を断定しない。,,1917,推定,Hashimoto systematized the evidence; 1917 marks his early paper and does not assert the date of naming.
+KANAZUKAI_OKU_NO_YAMAMICHI,HASHIMOTO_KANA_PAPER,影響,橋本が石塚の写本を検討し、1917年の論文で再評価した。,,1917,確定,Hashimoto examined the manuscript and reappraised it in the 1917 paper.
+SAUSSURE,STRUCTURAL_LINGUISTICS,影響,プラハ言語学サークルが『講義』の体系観を出発点の一つとした,,1926,推定,The Prague Linguistic Circle took the Course's view of language as a system as one of its starting points.
+SYNCHRONY_DIACHRONY,STRUCTURAL_LINGUISTICS,可能にした,共時態を独立の研究対象としたことで、一時点の体系を記述する構造主義の方法が成り立った,,1926,推定,Making synchrony an object of study in its own right allowed the structuralist method of describing a system at one moment.
+HITTITE,LARYNGEAL_THEORY,可能にした,イェジ・クリウォヴィチ（1927）らがヒッタイト語の喉音 h を指摘し喉音理論を実証した。,,1927,確定,"Jerzy Kurylowicz (1927) matched Hittite h to Saussure's posited elements, corroborating the theory."
+VENTRIS,LINEAR_B,確立,1952年に線文字Bがギリシア語を書いたものだと示し、チャドウィックとの共著（1953年）で論証した,,1952,確定,"Showed in 1952 that Linear B wrote Greek, and set out the proof with John Chadwick in 1953."
+CHOMSKY,GENERATIVE_GRAMMAR,確立,『統辞構造論』（1957年）で生成文法の枠組みを示した,,1957,確定,Laid out the framework of generative grammar in Syntactic Structures (1957).
+STRUCTURAL_LINGUISTICS,GENERATIVE_GRAMMAR,影響,チョムスキーは師ハリスらのアメリカ構造主義（分布主義）を批判的に継承して出発した（反発を含む影響）,,1957,確定,Chomsky began by critically reworking the American structuralism (distributionalism) of his teacher Harris and others; influence that includes reaction.
+GREENBERG,TYPOLOGY,確立,1963年の論文「意味のある要素の順序を中心とした文法の普遍性」で、30言語の比較から含意的普遍性を示した,,1963,確定,His 1963 paper on universals of grammar with reference to the order of meaningful elements drew implicational universals from a 30-language sample.
+STRUCTURAL_LINGUISTICS,TYPOLOGY,影響,プラハ学派（とくにヤコブソン）の含意的法則の考え方が、グリーンバーグの含意的普遍性に先行するとされる,,1963,推定,"The Prague School's idea of implicational laws, especially Jakobson's, is regarded as a precursor of Greenberg's implicational universals."
+LANGUE_PAROLE,GENERATIVE_GRAMMAR,影響,『文法理論の諸相』（1965年）が、言語能力と言語運用の区別をソシュールのラングとパロールに対比して論じた,,1965,確定,Aspects of the Theory of Syntax (1965) discussed the competence/performance distinction in comparison with Saussure's langue and parole.
