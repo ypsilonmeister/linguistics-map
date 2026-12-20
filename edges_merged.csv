@@ -4,7 +4,6 @@ EGYPTIAN_HIEROGLYPHS,PROTO_SINAITIC,系譜,原シナイ文字はヒエログリ�
 HITTITE,CUNEIFORM,借用,アナトリアのヒッタイト語は、メソポタミアの楔形文字を取り入れて記された。,,-1600,推定,Hittite was written in cuneiform adopted from Mesopotamia.
 PROTO_INDO_EUROPEAN,HITTITE,系譜,インド・ヨーロッパ祖語から最初に分岐した可能性が高いアナトリア語派に属する（分岐モデル細部は論争あり）。,,-1600,推定,"Belongs to the Anatolian branch, widely seen as earliest split from PIE; details debated."
 PROTO_INDO_EUROPEAN,INDO_IRANIAN,系譜,インド・ヨーロッパ祖語からインド・イラン祖語を経て分岐。,,-1500,推定,Descended from PIE via Proto-Indo-Iranian.
-LINEAR_B,ANCIENT_GREEK,系譜,線文字Bは、古典ギリシア語の祖先段階にあたるミケーネ・ギリシア語を記した最古のギリシア語の文字資料。,,-1450,確定,"Linear B records Mycenaean Greek, the earliest attested stage of Greek."
 PROTO_INDO_EUROPEAN,ANCIENT_GREEK,系譜,インド・ヨーロッパ祖語からヘレニック語派として分岐。,,-1400,推定,Descended from PIE as the Hellenic branch.
 PROTO_SINAITIC,PHOENICIAN_ALPHABET,系譜,原カナン文字を経てフェニキア文字に至る,,-1050,推定,Leads to the Phoenician alphabet by way of Proto-Canaanite.
 PHOENICIAN_ALPHABET,GREEK_ALPHABET,系譜,ギリシア人がフェニキア文字を借用し、一部の字を母音字に転用した,,-800,推定,The Greeks borrowed the Phoenician letters and repurposed some of them as vowels.
@@ -204,3 +203,6 @@ KNOROZOV_MAYA_1952,MAYA_DECODING_RESEARCH,可能にした,音価・音節の分�
 PROSKOURIAKOFF_MAYA_1960,MAYA_DECODING_RESEARCH,可能にした,碑文の日付配列を統治者の生涯として読む道を開き、歴史的読解を可能にした。,,1960,確定,Her reading of date patterns as rulers' life histories enabled historical interpretation of the inscriptions.
 MAYA_DECODING_RESEARCH,MAYA_GLYPHIC_WRITING,可能にした,研究の蓄積によって文字の解読が進んだ。文字の起源を確立したという関係ではない。,,1960,推定,Accumulated research made the script readable; this is not a claim about the script's origin.
 OLD_CHINESE,KOREAN_LANGUAGE,借用,中国語由来の漢語系語彙が長期にわたり借用された。文字の採用そのものとは別の経路であり、語彙に占める割合は数え方により異なるため数値は置かない。,,600,推定,"Sino-Korean vocabulary was borrowed from Chinese over a long period — a separate channel from the adoption of the script itself; no fixed percentage is stated, as counts vary by method."
+PROTO_INDO_EUROPEAN,MYCENAEAN_GREEK,系譜,ギリシア語派の最古の段階。古典ギリシア語とは祖語を共有する兄弟の関係で、直接の祖先ではない。,,-1450,推定,"The earliest stage of the Greek branch; a sibling of Classical Greek sharing the proto-language, not its direct ancestor."
+LINEAR_B,MYCENAEAN_GREEK,可能にした,線文字Bはミケーネ・ギリシア語を記すために使われ、その記録を可能にした（文字が言語の祖先という関係ではない）。,,-1450,推定,Linear B was used to write Mycenaean Greek and made its records possible; the script is not an ancestor of the language.
+MEILLET,LUCIEN_TESNIERE,師弟,テニエールはコレージュ・ド・フランスでメイエとヴァンドリエスの講義を受けた（1919〜1920年）。,,1919,推定,Tesnière attended the lectures of Meillet and Vendryes at the Collège de France (1919–1920).

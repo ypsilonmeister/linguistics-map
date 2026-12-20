@@ -3499,6 +3499,26 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "The mid-20th-century research tradition — phonetic analysis and historical readings of inscriptions — through which Maya glyphs were progressively deciphered; no single study completed the decipherment."
+  },
+  {
+   "id": "MYCENAEAN_GREEK",
+   "name": "ミケーネ・ギリシア語",
+   "field": "系統・言語",
+   "group": "系統・言語",
+   "desc": "線文字Bで記録された最古のギリシア語。後の諸方言の直接の祖先ではなく、最も近いのはアルカド・キプロス方言とされる。",
+   "year": -1450,
+   "yearConf": "推定",
+   "source": null,
+   "step": 1,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": "Families & Languages",
+   "name_en": "Mycenaean Greek",
+   "epoch": "青銅器時代",
+   "epoch_en": "Bronze Age",
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "The earliest attested Greek, recorded in Linear B; not the direct ancestor of any later dialect, closest to Arcadocypriot."
   }
  ],
  "edges": [
@@ -3555,17 +3575,6 @@
    "source": null,
    "year": -1500,
    "yearConf": "推定",
-   "step": 1
-  },
-  {
-   "s": "LINEAR_B",
-   "t": "ANCIENT_GREEK",
-   "type": "系譜",
-   "basis": "線文字Bは、古典ギリシア語の祖先段階にあたるミケーネ・ギリシア語を記した最古のギリシア語の文字資料。",
-   "basis_en": "Linear B records Mycenaean Greek, the earliest attested stage of Greek.",
-   "source": null,
-   "year": -1450,
-   "yearConf": "確定",
    "step": 1
   },
   {
@@ -5756,6 +5765,39 @@
    "year": 600,
    "yearConf": "推定",
    "step": 6
+  },
+  {
+   "s": "PROTO_INDO_EUROPEAN",
+   "t": "MYCENAEAN_GREEK",
+   "type": "系譜",
+   "basis": "ギリシア語派の最古の段階。古典ギリシア語とは祖語を共有する兄弟の関係で、直接の祖先ではない。",
+   "basis_en": "The earliest stage of the Greek branch; a sibling of Classical Greek sharing the proto-language, not its direct ancestor.",
+   "source": null,
+   "year": -1450,
+   "yearConf": "推定",
+   "step": 1
+  },
+  {
+   "s": "LINEAR_B",
+   "t": "MYCENAEAN_GREEK",
+   "type": "可能にした",
+   "basis": "線文字Bはミケーネ・ギリシア語を記すために使われ、その記録を可能にした（文字が言語の祖先という関係ではない）。",
+   "basis_en": "Linear B was used to write Mycenaean Greek and made its records possible; the script is not an ancestor of the language.",
+   "source": null,
+   "year": -1450,
+   "yearConf": "推定",
+   "step": 1
+  },
+  {
+   "s": "MEILLET",
+   "t": "LUCIEN_TESNIERE",
+   "type": "師弟",
+   "basis": "テニエールはコレージュ・ド・フランスでメイエとヴァンドリエスの講義を受けた（1919〜1920年）。",
+   "basis_en": "Tesnière attended the lectures of Meillet and Vendryes at the Collège de France (1919–1920).",
+   "source": null,
+   "year": 1919,
+   "yearConf": "推定",
+   "step": 5
   }
  ],
  "palette": {
