@@ -11,8 +11,8 @@ PHOENICIAN_ALPHABET,GREEK_ALPHABET,系譜,ギリシア人がフェニキア文�
 GREEK_ALPHABET,LATIN_ALPHABET,系譜,西方系のギリシア文字がエトルリア文字を経てローマに伝わった,,-700,推定,A western variety of the Greek alphabet reached Rome by way of Etruscan.
 PROTO_INDO_EUROPEAN,LATIN_ROMANCE,系譜,イタリック語派（ラテン語）を経てロマンス諸語へ分岐。,,-600,推定,Descended from PIE via the Italic branch (Latin) into Romance languages.
 PROTO_INDO_EUROPEAN,GERMANIC_BRANCH,系譜,比較方法によりインド・ヨーロッパ祖語から分岐した語派として再建。,,-500,推定,Reconstructed via the comparative method as descending from PIE.
-ORACLE_BONE,KANJI,系譜,甲骨文字は金文・篆書を経て、秦の小篆による統一へ連なる,,-221,推定,Oracle bone script leads through bronze inscriptions and seal script to the Qin unification in small seal script.
-KANJI,KANJI_IN_JAPAN,系譜,中国で成立した漢字が日本列島へ伝わり、列島の文字運用の出発点になった。,,475,推定,"Chinese characters, developed in China, were transmitted to the Japanese archipelago and became the starting point of writing there."
+ORACLE_BONE,KANJI,系譜,甲骨文字は金文・篆書を経て、秦の小篆による統一へ連なる。甲骨文は初期の漢字資料であり、金文の唯一の親という意味ではない。,,-221,推定,Oracle bone script leads through bronze inscriptions and seal script to the Qin unification in small seal script.
+KANJI,KANJI_IN_JAPAN,借用,中国で成立した漢字が日本列島へ伝わり、列島の文字運用の出発点になった。,,475,推定,"Chinese characters, developed in China, were transmitted to the Japanese archipelago and became the starting point of writing there."
 PROTO_INDO_EUROPEAN,SLAVIC_BRANCH,系譜,インド・ヨーロッパ祖語からバルト・スラヴ系を経て分岐（細部の時期は論争あり）。,,500,推定,Descended from PIE through Balto-Slavic; exact branching timeline debated.
 KANJI_IN_JAPAN,ON_READINGS,借用,漢字とともに中国語由来の読みが複数の時期・経路から入った。年は古い層の代理値。,,600,推定,Chinese-derived character readings were borrowed through multiple historical routes.
 PROTO_JAPONIC,JAPANESE_BRANCH,系譜,比較言語学で本土側と琉球側に共通祖先を再建。600は図示のみで厳密な分岐年代は論争あり。,,600,推定,Comparative reconstruction supports a shared ancestor; 600 is a display proxy and exact dating is debated.
@@ -25,7 +25,6 @@ OLD_JAPANESE,KOJIKI_TEXT,可能にした,上代語の歌謡が表音表記で記
 KANJI_IN_JAPAN,KUN_READINGS,可能にした,受容した漢字の意味に対応する既存の和語を読みとして結び付けた。和語自体の借用ではない。,,825,推定,Adopted characters provided written forms for existing Japanese words; the words were not borrowed.
 AINU_LANGUAGE,JAPANESE_BRANCH,借用,日本語「ラッコ」はアイヌ語由来。1490頃は文献の「らっこの皮」の用例を目印とし、実際の借用年・経路を断定しない。,,1490,推定,"Japanese rakko ‘sea otter’ is of Ainu origin. A text from around 1490 attests the term for its fur, not the original borrowing event."
 RYUKYUAN_LANGUAGES,OMORO_SOSHI,可能にした,琉球側の古い歌謡のことばが王府の編纂物に記録された。記録年を言語成立年にはしない。,,1531,確定,The royal anthology preserves earlier Ryukyuan song language; its compilation does not date the branch's origin.
-AYUISHO,OLD_JAPANESE,影響,『あゆひ抄』は日本語の助詞・助動詞にあたる要素を「脚結」として分類した最初期の文法書で、後の国語文法研究の土台になった。,,1778,確定,"The Ayuishō, one of the earliest Japanese grammars, classified bound forms as ayuhi and laid groundwork for later grammatical study."
 FUJITANI_NARIAKIRA,AYUISHO,確立,成章が脚結を独自に分類して刊行。現代の助詞・助動詞の分類と完全に一致しない。,,1778,確定,"Fujitani published a classification of ayuhi, which is not identical to modern categories."
 WILLIAM_JONES,INDO_IRANIAN,影響,1786年の講演でサンスクリットと欧州古典語の共通起源仮説を提示し比較研究を促した。,,1786,確定,His 1786 address drew scholarly attention to Sanskrit's affinity with European classical languages.
 JODAI_DISTINCT_KANA,KOJIKIDEN,影響,「仮字の事」は二類に関わる観察史の一部。宣長がどこまで規則を捉えていたかは論争あり。,,1798,推定,The kana discussion belongs to the history of observing the distinction; its scope remains debated.
@@ -67,12 +66,12 @@ GREENBERG,TYPOLOGY,確立,1963年の論文「意味のある要素の順序を�
 STRUCTURAL_LINGUISTICS,TYPOLOGY,影響,プラハ学派（とくにヤコブソン）の含意的法則の考え方が、グリーンバーグの含意的普遍性に先行するとされる,,1963,推定,"The Prague School's idea of implicational laws, especially Jakobson's, is regarded as a precursor of Greenberg's implicational universals."
 LANGUE_PAROLE,GENERATIVE_GRAMMAR,影響,『文法理論の諸相』（1965年）が、言語能力と言語運用の区別をソシュールのラングとパロールに対比して論じた,,1965,確定,Aspects of the Theory of Syntax (1965) discussed the competence/performance distinction in comparison with Saussure's langue and parole.
 URALIC_FAMILY,FINNO_UGRIC,系譜,伝統的分類でウラル語族の主要下位群とされる（サモエード語派との分岐時期・内部構造は論争あり）。,W-612,-2000,推定,Traditional major grouping within Uralic; exact internal branching remains debated.
-FINNO_UGRIC,FINNISH_ESTONIAN,系譜,バルト・フィン諸語としてフィン・ウゴル系から分岐。,W-612,1200,推定,Descended from Finno-Ugric as the Baltic-Finnic sub-branch.
-FINNO_UGRIC,HUNGARIAN,系譜,ウゴル諸語として分岐し10世紀頃に中央ヨーロッパへ定着。,W-612,1000,推定,Descended via Ugric and settled in Central Europe around the 10th century.
+FINNO_UGRIC,FINNISH_ESTONIAN,系譜,バルト・フィン諸語としてフィン・ウゴル系から分岐。なおフィン・ウゴル諸語という中間分類の単系統性には論争あり。,W-612,1200,推定,Descended from Finno-Ugric as the Baltic-Finnic sub-branch.
+FINNO_UGRIC,HUNGARIAN,系譜,ウゴル諸語として分岐し10世紀頃に中央ヨーロッパへ定着。なおフィン・ウゴル諸語という中間分類の単系統性には論争あり。,W-612,1000,推定,Descended via Ugric and settled in Central Europe around the 10th century.
 SINO_TIBETAN_FAMILY,OLD_CHINESE,系譜,シナ・チベット祖語から分岐した中国語（Sinitic）の最古の記録段階。,W-612,-1250,推定,Earliest attested stage of the Sinitic branch of Sino-Tibetan.
 SINO_TIBETAN_FAMILY,TIBETO_BURMAN,系譜,シナ・チベット語族の非中国語群（チベット・ビルマ側）として分岐（高次分類には論争あり）。,W-612,-2000,推定,Non-Sinitic branch of Sino-Tibetan; higher-level internal tree remains debated.
-TIBETO_BURMAN,CLASSICAL_TIBETAN,系譜,チベット諸語に属し7世紀以降に古典書き言葉として定着。,W-612,650,推定,"Descended within Tibeto-Burman, standardized as Classical Tibetan from the 7th century."
-TIBETO_BURMAN,BURMESE,系譜,ロロ・ビルマ諸語として分岐し1113年のミャゼディ碑文で記録される。,W-612,1113,確定,"Descended within Lolo-Burmese, attested in the 1113 Myazedi inscription."
+TIBETO_BURMAN,CLASSICAL_TIBETAN,系譜,チベット諸語に属し7世紀以降に古典書き言葉として定着。なおチベット・ビルマ諸語の単系統性には論争あり。,W-612,650,推定,"Descended within Tibeto-Burman, standardized as Classical Tibetan from the 7th century."
+TIBETO_BURMAN,BURMESE,系譜,ロロ・ビルマ諸語として分岐し1113年のミャゼディ碑文で記録される。単系統性には論争あり。1113年のミャゼディ碑文はビルマ語の初期の記録である。,W-612,1113,確定,"Descended within Lolo-Burmese, attested in the 1113 Myazedi inscription."
 OLD_CHINESE,ORACLE_BONE,可能にした,上古中国語の語彙・文法構造が甲骨文字の記録体系を支えた。,W-612,-1250,推定,Old Chinese language structure underlay the Shang oracle bone script.
 OLD_CHINESE,KANJI,可能にした,上古〜漢代中国語の文字化を通じて漢字体系が統一・標準化された。,W-612,-221,推定,Standardized Chinese script evolved directly to encode Old Chinese.
 AUSTRONESIAN_FAMILY,MALAY_INDONESIAN,系譜,マレー・ポリネシア語派を経て東南アジア島嶼部の交易共通語として展開。,W-612,683,確定,Descended via Malayo-Polynesian and attested from 7th-century Srivijaya inscriptions.
@@ -87,23 +86,20 @@ CUNEIFORM,AKKADIAN,借用,シュメール語の楔形文字を借用・適応し
 SEMITIC_BRANCH,PHOENICIAN_ALPHABET,可能にした,セム系言語の子音語根構造が母音を省くアブジャド（フェニキア文字）の成立を可能にした。,W-612,-1050,推定,Semitic consonantal root morphology enabled the development of the Phoenician abjad.
 TURKIC_FAMILY,TYPOLOGY,影響,典型的なSOV語順・膠着語・母音調和の事例として言語類型論で広く参照される（アルタイ諸語という系統仮説は論争あり）。,W-612,1963,確定,"Frequently cited in typology for SOV order, agglutination, and vowel harmony; Altaic genetic link disputed."
 URALIC_FAMILY,TYPOLOGY,影響,豊富な格体系・膠着構造・母音調和が類型論的比較の代表例となっている。,W-612,1963,確定,Core typological exemplar for agglutinative case morphology and vowel harmony.
-BASQUE,LATIN_ROMANCE,借用,長期間の地理的接触によりラテン語・ロマンス諸語から多数の語彙を借用（系統関係はなし）。,W-612,1545,推定,"Extensive lexical borrowing from Latin and Romance through proximity, without genetic kinship."
+LATIN_ROMANCE,BASQUE,借用,ローマ時代以来の接触で、ラテン語・ロマンス諸語から多数の語彙を借用した（bake「平和」< pax 系、liburu「本」< librum など）。借用は長期にわたるもので単一年ではない。系統関係はない。,W-612,-100,推定,"Through contact since Roman times, Basque borrowed many words from Latin and the Romance languages (e.g. bake ""peace"", liburu ""book""); the borrowing spans centuries and has no single year. No genealogical relation."
 BASQUE,TYPOLOGY,影響,ヨーロッパでは極めて稀な能格・絶対格言語の事例として類型論・文法研究で重要視される。,W-612,1963,確定,Landmark European example of ergative-absolutive alignment in linguistic typology.
 TURKIC_FAMILY,JAPANESE_BRANCH,影響,語順や膠着性などの類型的類似が「アルタイ諸語仮説」で議論されてきたが、系統関係には強い論争あり（系譜ではなく類型比較の参考線）。,W-612,1963,推定,"Typological similarities fueled the Altaic hypothesis, but genetic kinship with Japonic is strongly disputed (not a lineage edge)."
 GREENBERG,NIGER_CONGO,確立,Greenbergの1963年の分類が広義の枠組みを提示した。周縁の全所属を確立した意味ではない。,W-613,1963,確定,Greenberg set out the broad classification in 1963; this does not settle all membership.
 NIGER_CONGO,ATLANTIC_CONGO,系譜,広義分類の中核として表示。論争あり：周縁諸群の包含や上位の樹形は同一でない。,W-613,2022,推定,Shown as the central grouping in broad Niger–Congo; peripheral membership and the wider tree are disputed.
 ATLANTIC_CONGO,NARROW_BANTU,系譜,狭義バントゥはベヌエ・コンゴおよびバントイドを介した下位群。中間階層を省略。,W-613,2022,推定,Narrow Bantu is nested through Benue–Congo and Bantoid; intermediate levels are omitted.
 NARROW_BANTU,ZULU,系譜,ズールー語はングニ系のバントゥ語。ングニを省略。,W-613,2022,推定,Zulu is an Nguni Bantu language; Nguni is omitted as an intermediate level.
-KHOEKHOE,CLICK_CONSONANTS,派生,LadefogedとTraillがNama資料の吸着音を音声学的に記載。,W-613,1984,確定,Ladefoged and Traill described clicks using Nama data.
+KHOEKHOE,CLICK_CONSONANTS,派生,LadefogedとTraillがNama（コエコエ語）資料の吸着音を音声学的に記載した。特徴の起源という意味ではなく、代表的な記述例である。,W-613,1984,確定,Ladefoged and Traill described clicks using Nama data.
 CLICK_CONSONANTS,ZULU,借用,接触により祖ングニ系に取り込まれた音を継承したとする分析。特定の供給言語・時期には論争あり。,W-613,2022,推定,Analysis traces the clicks to contact in ancestral Nguni; the precise donor and timing are disputed.
-NARROW_BANTU,BANTU_NOUN_CLASSES,派生,バントゥ語Fweの文法に名詞クラスと一致の実例。数や形の一律性は主張しない。,W-613,2022,推定,"The Fwe grammar illustrates noun classes and agreement, not a uniform inventory for all Bantu languages."
-ZULU,BANTU_NOUN_CLASSES,派生,isiZuluの名詞クラスと一致の例。数や形の普遍化はしない。,W-613,2016,推定,"The study illustrates noun class agreement in isiZulu, without universalizing its specific inventory."
-QUECHUA_LANGUAGES,SANTO_TOMAS_QUECHUA_GRAMMAR,確立,標題と書誌がケチュア語文法書と刊年を示す。現代全変種の記述ではない。,W-613,1560,確定,The catalogue dates a Quechua grammar; it does not cover all modern varieties.
-NAHUATL,MOLINA_NAHUATL_VOCABULARY,確立,Huntingtonの現物画像と書誌がナワトル語・スペイン語と1571年刊を示す。,W-613,1571,確定,The Huntington facsimile and catalogue identify Nahuatl and Spanish and date the printing to 1571.
+NARROW_BANTU,BANTU_NOUN_CLASSES,派生,バントゥ諸語の記述から抽出された文法特徴で、特定の言語から派生したという意味ではない（実例としてFweの文法）。,W-613,2022,推定,"The Fwe grammar illustrates noun classes and agreement, not a uniform inventory for all Bantu languages."
+QUECHUA_LANGUAGES,SANTO_TOMAS_QUECHUA_GRAMMAR,確立,標題と書誌がケチュア語文法書と刊年を示す。現代全変種の記述ではない。これは当該段階の記録であり、言語の成立を意味しない。,W-613,1560,確定,The catalogue dates a Quechua grammar; it does not cover all modern varieties.
+NAHUATL,MOLINA_NAHUATL_VOCABULARY,確立,Huntingtonの現物画像と書誌がナワトル語・スペイン語と1571年刊を示す。これは当該段階の記録であり、言語の成立を意味しない。,W-613,1571,確定,The Huntington facsimile and catalogue identify Nahuatl and Spanish and date the printing to 1571.
 LATIN_ALPHABET,SANTO_TOMAS_QUECHUA_GRAMMAR,可能にした,文献に採用されたラテン字表記。ケチュア語の系譜とは無関係。,W-613,1560,確定,"Latin letters used in the printed grammar, not a claim about the ancestry of Quechua."
 LATIN_ALPHABET,MOLINA_NAHUATL_VOCABULARY,可能にした,現物画像でナワトル語のラテン字表記を確認できる。,W-613,1571,確定,The facsimile shows Nahuatl transcribed with Latin letters.
-KNOROZOV_MAYA_1952,MAYA_GLYPHIC_WRITING,確立,1952年論文がマヤ文字の音価の分析を進めた。単独で完全解読したという辺ではない。,W-613,1952,確定,"The 1952 article advanced phonetic analysis, not a claim of complete decipherment by one person."
-PROSKOURIAKOFF_MAYA_1960,MAYA_GLYPHIC_WRITING,確立,ピエドラス・ネグラス碑文の日付配列から統治者の生涯を論じた。,W-613,1960,確定,Patterns of dates in the Piedras Negras inscriptions were interpreted as rulers' life events.
 SEQUOYAH,CHEROKEE_SYLLABARY,確立,米議会図書館はセコイアが1821年に考案した音節文字を1828年創刊紙が用いたと記載。,W-613,1821,確定,The Library of Congress dates Sequoyah's syllabary to 1821 and its use in the newspaper to 1828.
 OCEANIC_LANGUAGES,POLYNESIAN_LANGUAGES,系譜,Blustの比較分類でポリネシア諸語はオセアニックの下位群。中間群を省略。,W-613,2013,推定,Blust classifies Polynesian within Oceanic; intermediate groups are omitted.
 POLYNESIAN_LANGUAGES,NEW_ZEALAND_MAORI,系譜,東部ポリネシアのニュージーランド・マオリ語。中間群を省略。,W-613,2013,推定,New Zealand Māori belongs to Eastern Polynesian; intermediate groups are omitted.
@@ -151,7 +147,7 @@ GLAGOLITIC_ALPHABET,CYRILLIC_ALPHABET,影響,スラヴ語固有音を表す追�
 GREEK_ALPHABET,OLD_ITALIC_SCRIPTS,系譜,古イタリア文字は西方ギリシア文字の伝播から成立した,"""""",-700,推定,Old Italic scripts descended from Western Greek alphabets.
 OLD_ITALIC_SCRIPTS,LATIN_ALPHABET,系譜,ラテン文字はエトルリア文字を含む古イタリア文字から派生した,"""""",-700,推定,The Latin alphabet evolved from Etruscan and Old Italic models.
 OLD_ITALIC_SCRIPTS,RUNIC_ALPHABET,派生,ルーン文字は古イタリア文字（北エトルリア系）を祖とする説が有力だが、ラテン文字・ギリシア文字起源説もあり論争あり,"""""",150,推定,"Runic is widely linked to Old Italic (North Etruscan) alphabets, though Latin and Greek origin theories remain debated."
-GREEK_ALPHABET,ARMENIAN_ALPHABET,影響,メスロプ・マシュトツはギリシア文字の母音表記・配列を参照してアルメニア文字を設計した,"""""",405,確定,Mesrop Mashtots consulted Greek alphabetic structure when inventing the Armenian script.
+GREEK_ALPHABET,ARMENIAN_ALPHABET,影響,メスロプ・マシュトツはギリシア文字の母音表記・配列を参照してアルメニア文字を設計した,"""""",405,推定,Mesrop Mashtots consulted Greek alphabetic structure when inventing the Armenian script.
 GREEK_ALPHABET,GEORGIAN_SCRIPT,影響,グルジア文字はギリシア文字の配列・母音体系から影響を受けたとする説が多い（アルメニア文字との先後や独自性は論争あり）,"""""",430,推定,Georgian shows structural parallels with Greek order; priority and relationship to Armenian remain debated.
 PROTO_SINAITIC,GE_EZ_SCRIPT,系譜,ゲエズ文字は原シナイ文字に遡る南アラビア文字系に由来する（分岐年代や直接経路の細部は論争あり）,"""""",-100,推定,"Ge'ez derives from Ancient South Arabian, ultimately linked to Proto-Sinaitic; exact dating and transmission remain debated."
 SEJONG_THE_GREAT,HANGUL,確立,世宗は1443年に訓民正音（ハングル）を創製し、1446年に頒布した,"""""",1443,確定,King Sejong created Hunminjeongeum (Hangul) in 1443 and promulgated it in 1446.
@@ -174,7 +170,6 @@ GREENBERG,GREENBERG_WORD_ORDER,確立,比較標本から語順の含意的傾向
 GREENBERG_WORD_ORDER,TYPOLOGY,影響,語順の比較が類型論における文法的普遍性の具体的な研究例になった。,W-619,1963,確定,Word-order comparison became a concrete case of researching grammatical universals.
 LUCIEN_TESNIERE,DEPENDENCY_SYNTAX_TESNIERE,確立,死後刊行の主著が語の依存を中心とする分析を提示した。,W-619,1959,確定,His posthumous book presents syntax centered on dependencies.
 LUCIEN_TESNIERE,VERBAL_VALENCY,確立,動詞の参与者を結合価として体系に組み込んだ。,W-619,1959,確定,The book systematizes verbal arguments using valency.
-VERBAL_VALENCY,DEPENDENCY_SYNTAX_TESNIERE,可能にした,結合価を使い、依存構造の中で動詞が許す項を明示する。,W-619,1959,確定,Valency specifies a verb's licensed arguments in the dependency structure.
 CONSTRUCTION_GRAMMAR,ADELE_GOLDBERG,影響,既存の構文文法を項構造の研究に展開。理論ごとの抽象度には論争あり。,W-619,1995,確定,Applies constructional analysis to argument structure; levels of abstraction are debated.
 CONSTRUCTION_GRAMMAR,COGNITIVE_LINGUISTICS,影響,項構造構文の分析は認知言語学系の研究に加わった。ただし構文文法の全流派を包含しない。,W-619,1995,確定,Argument-structure constructions inform cognitive-linguistic research; not all constructionist frameworks are subsumed.
 COGNITIVE_LINGUISTICS,BYBEE_USAGE_BASED_GRAMMAR,影響,認知と実際の使用を結び、頻度・類推などの一般過程を扱う。認知言語学全体の単一モデルではない。,W-619,2010,確定,Connects cognition and usage via processes such as frequency and analogy rather than defining one model for the whole field.
@@ -183,7 +178,6 @@ SAUSSURE,TOKIEDA_LANGUAGE_PROCESS,影響,ソシュール的な言語観への批
 HASHIMOTO_SHINKICHI,HASHIMOTO_GRAMMAR,確立,国語法要説を文献上の基準に採る。後の教科書への採用とは別。,W-619,1934,確定,"Uses the 1934 grammar as a documentary anchor, distinct from later school adoption."
 KANJI,IDU_SCRIPT,派生,漢字の音と訓を借り、朝鮮語の語順で書く方式として生まれた,W-620,600,推定,It arose by borrowing the sounds and meanings of Chinese characters to write in Korean word order
 IDU_SCRIPT,KOREAN_LANGUAGE,可能にした,訓民正音より前の朝鮮語は、吏読や郷札などの借字表記によって記録された,W-620,700,推定,"Before the Hunminjeongeum, Korean was recorded through borrowed-character systems such as Idu and Hyangchal"
-KANJI,KOREAN_LANGUAGE,借用,朝鮮語の語彙の半分以上を漢字語が占める,W-620,600,推定,Sino-Korean words make up more than half of the Korean vocabulary
 AUSTROASIATIC_FAMILY,VIETNAMESE,系譜,ベトナム語はオーストロアジア語族のベト・ムオン語群に属するとするのが通説（中間段階は省略）,W-620,1954,確定,Vietnamese is generally placed in the Vietic branch of Austroasiatic (intermediate groupings omitted)
 HAUDRICOURT,TONOGENESIS,確立,「ベトナム語の声調の起源について」（1954年）,W-620,1954,確定,'On the origin of tones in Vietnamese' (1954)
 TONOGENESIS,VIETNAMESE,可能にした,声調が語末子音の消失から生じたと示したことで、声調をもつベトナム語を声調のないモン・クメール諸語と同系とみなすことが可能になった,W-620,1954,確定,Showing that tones arose from lost final consonants made it possible to relate tonal Vietnamese to non-tonal Mon-Khmer languages
@@ -193,7 +187,7 @@ LATIN_ALPHABET,CHU_QUOC_NGU,派生,ラテン文字に補助記号を加え、声
 ALEXANDRE_DE_RHODES,CHU_QUOC_NGU,確立,『ベトナム語・ポルトガル語・ラテン語辞典』（1651年）。先行する宣教師たちの表記を集成したもので、単独の発明ではない,W-620,1651,確定,"Dictionarium Annamiticum Lusitanum et Latinum (1651), which consolidated earlier missionaries' spellings rather than inventing them alone"
 INDO_IRANIAN,THAI_LANGUAGE,借用,上座部仏教を通じて、パーリ語とサンスクリットから宗教・学術・王室の語彙を多く取り入れた,W-620,1292,推定,"Through Theravada Buddhism, Thai took much religious, learned and royal vocabulary from Pali and Sanskrit"
 THAI_SCRIPT,THAI_LANGUAGE,可能にした,ラームカムヘーン王碑文がタイ語の最初期の記録とされる（碑文の真贋は論争あり）,W-620,1292,推定,The Ram Khamhaeng inscription is held to be the earliest record of Thai (its authenticity is disputed)
-FRENCH_SIGN_LANGUAGE,ASL,系譜,フランスのろう教師クレールが1817年にハートフォードのろう学校で教え、フランス手話が各地の手話と混ざってアメリカ手話が成立した,W-620,1817,確定,"The French deaf teacher Clerc taught at the Hartford school from 1817, and French Sign Language mixed with local signing to form ASL"
+FRENCH_SIGN_LANGUAGE,ASL,系譜,フランスのろう教師クレールが1817年にハートフォードのろう学校で教え、フランス手話が各地の手話と混ざってアメリカ手話が成立した。なお成立には現地の手話の寄与もある。,W-620,1817,確定,"The French deaf teacher Clerc taught at the Hartford school from 1817, and French Sign Language mixed with local signing to form ASL"
 STOKOE,SIGN_LANGUAGE_LINGUISTICS,確立,『手話の構造』（1960年）,W-620,1960,確定,Sign Language Structure (1960)
 PHONEME,SIGN_LANGUAGE_LINGUISTICS,影響,ストーキーは音素の考え方にならい、手話の最小単位（手の形・位置・動き）を「キリーム」と名づけて分析した,W-620,1960,確定,"On the model of the phoneme, Stokoe named the minimal units of signs (handshape, location, movement) 'cheremes'"
 ASL,SIGN_LANGUAGE_LINGUISTICS,可能にした,ストーキーの分析はギャローデット大学で使われていたアメリカ手話を対象にした,W-620,1960,確定,Stokoe's analysis was based on the American Sign Language used at Gallaudet
@@ -205,5 +199,8 @@ GENERATIVE_GRAMMAR,LANGUAGE_BIOPROGRAM,影響,言語能力が生得的だとす�
 ZAMENHOF,ESPERANTO,確立,『第一書』（1887年）,W-620,1887,確定,Unua Libro (1887)
 LATIN_ROMANCE,ESPERANTO,借用,語根の多くをラテン語とロマンス諸語から取った,W-620,1887,確定,Many of its roots come from Latin and the Romance languages
 GERMANIC_BRANCH,ESPERANTO,借用,ドイツ語や英語などゲルマン語派からも語根を取った,W-620,1887,確定,It also took roots from Germanic languages such as German and English
-SAUSSURE,MEILLET,師弟,メイヨはパリでソシュールの講義を受けた弟子筋にあたり、比較文法と社会言語学を受け継いだ。,,1891,推定,Meillet studied under Saussure in Paris and inherited his comparative and social view of language.
-STRUCTURAL_LINGUISTICS,DEPENDENCY_SYNTAX_TESNIERE,派生,テニエールは自らの統語論を「構造統語論（syntaxe structurale）」と位置づけ、構造言語学の系譜の上で依存関係による文の記述を築いた。,,1959,確定,"Tesnière framed his syntax as ""structural syntax"", building a dependency-based description of the sentence within the structuralist tradition."
+SAUSSURE,MEILLET,師弟,メイエはパリでソシュールの講義を受けた弟子筋にあたる。,,1891,推定,Meillet attended Saussure's lectures in Paris and stood in his line of students.
+KNOROZOV_MAYA_1952,MAYA_DECODING_RESEARCH,可能にした,音価・音節の分析が解読研究の突破口になった。,,1952,確定,"His phonetic, syllabic analysis opened the way for decipherment research."
+PROSKOURIAKOFF_MAYA_1960,MAYA_DECODING_RESEARCH,可能にした,碑文の日付配列を統治者の生涯として読む道を開き、歴史的読解を可能にした。,,1960,確定,Her reading of date patterns as rulers' life histories enabled historical interpretation of the inscriptions.
+MAYA_DECODING_RESEARCH,MAYA_GLYPHIC_WRITING,可能にした,研究の蓄積によって文字の解読が進んだ。文字の起源を確立したという関係ではない。,,1960,推定,Accumulated research made the script readable; this is not a claim about the script's origin.
+OLD_CHINESE,KOREAN_LANGUAGE,借用,中国語由来の漢語系語彙が長期にわたり借用された。文字の採用そのものとは別の経路であり、語彙に占める割合は数え方により異なるため数値は置かない。,,600,推定,"Sino-Korean vocabulary was borrowed from Chinese over a long period — a separate channel from the adoption of the script itself; no fixed percentage is stated, as counts vary by method."
