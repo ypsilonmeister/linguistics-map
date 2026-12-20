@@ -7,7 +7,7 @@ export const STORIES = [
     title: '祖語への旅',
     title_en: 'Journey to the proto-language',
     nodeIds: ['WILLIAM_JONES', 'INDO_IRANIAN', 'PROTO_INDO_EUROPEAN', 'GERMANIC_BRANCH'],
-    edgeTypes: ['影響', '系譜', '系譜'],
+    edgeTypes: ['影響', '借用', '系譜'],
     text: [
       '1786年、ジョーンズはサンスクリットとヨーロッパの古典語に共通の源がある可能性を口にした。',
       'その源はインド・ヨーロッパ祖語として再建され、語族全体の出発点になった。',
