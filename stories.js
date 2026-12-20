@@ -43,7 +43,7 @@ export const STORIES = [
     title: '漢字の受容',
     title_en: 'The reception of kanji',
     nodeIds: ['KANJI', 'KANJI_IN_JAPAN', 'MAN_YOGANA'],
-    edgeTypes: ['系譜', '派生'],
+    edgeTypes: ['借用', '派生'],
     text: [
       '中国で成立した漢字は海を渡り、日本列島の文字運用の出発点になった。',
       '漢字の音を借りて日本語の音節を書く方法が、万葉仮名として編み出された。',
