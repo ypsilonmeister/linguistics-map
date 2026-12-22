@@ -35,6 +35,36 @@ export const EDGE_STYLES = {
   '可能にした': { color: 0xa8d8a8, opacity: 0.7,  dash: [4, 2], guideWidth: 3, guideDash: [4, 2], lineStyle: 'dashed' },
 };
 
+
+// ノード種別ごとの形状（map-engine Issue #27）。種別は分野（group）とほぼ対応するが、
+// 文法・理論の中にある著作と学派だけ ID で振り分ける（種別の取り方の手当て）。
+export const TYPE_SHAPES = {
+  '人物': { shape: 'sphere', ja: '人物', en: 'Person' },
+  '言語': { shape: 'ring', ja: '言語・語族', en: 'Language / family' },
+  '文字': { shape: 'plate', ja: '文字', en: 'Script' },
+  '著作': { shape: 'plate', ja: '著作・資料', en: 'Work / source' },
+  '概念': { shape: 'octahedron', ja: '概念・法則', en: 'Concept / law' },
+  '学派': { shape: 'ring', ja: '学派・枠組み', en: 'School / framework' },
+};
+const WORK_NODE_IDS = new Set([
+  'AYUISHO', 'SANTO_TOMAS_QUECHUA_GRAMMAR', 'MOLINA_NAHUATL_VOCABULARY',
+  'HOPPER_TRAUGOTT_GRAMMATICALIZATION', 'HASHIMOTO_KANA_PAPER',
+]);
+const SCHOOL_NODE_IDS = new Set([
+  'GENERATIVE_GRAMMAR', 'CONSTRUCTION_GRAMMAR', 'HASHIMOTO_GRAMMAR', 'DEPENDENCY_SYNTAX_TESNIERE',
+  'NEOGRAMMARIANS', 'PRAGUE_LINGUISTIC_CIRCLE', 'STRUCTURAL_LINGUISTICS', 'COGNITIVE_LINGUISTICS',
+]);
+export const NODE_TYPE_OF = node => {
+  if (WORK_NODE_IDS.has(node.id)) return '著作';
+  if (SCHOOL_NODE_IDS.has(node.id)) return '学派';
+  switch (node.group) {
+    case '人物': return '人物';
+    case '系統・言語': return '言語';
+    case '文字': return '文字';
+    default: return '概念'; // 音韻・文法・理論・概念
+  }
+};
+
 export const STORAGE_KEY = 'linguistics-map:lang';
 
 export const EN_GUIDE_CHARS_PER_SEC = 16;
